@@ -42,3 +42,6 @@
 
 # Python bytecode (tools/pal-sim and other scripts)
 __pycache__/
+
+# Agent worktrees and local Claude Code state (never committed).
+/.claude/
